@@ -9,7 +9,7 @@ When running jobs via Discovery, use `srun --partition=short --nodes=1 --ntasks=
 
 See here for more: https://en.wikibooks.org/wiki/SPM/Installation_on_64bit_Linux
 
-*** In terminal:
+**In terminal:**
 `cd /work/mindlab/Projects/fitkids2mus/matlabprograms`
 `unzip spm12.zip`
 `git clone https://github.com/ToolboxHub/ToolboxToolbox.git`
@@ -17,26 +17,28 @@ See here for more: https://en.wikibooks.org/wiki/SPM/Installation_on_64bit_Linux
 Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `cp -p (where-you-cloned-it)/ToolboxToolbox/sampleStartup.m (your-userpath)/startup.m`
 
-*** In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 10 GB): 
+**In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 10 GB): **
 `newpath = '/work/mindlab/Projects/fitkids2mus/matlabprograms`
 `userpath(newpath)`
 `startup`
 
-*** Test toolboxes installed using these commands and compare output at https://github.com/ToolboxHub/ToolboxToolbox#installation
+**Test toolboxes installed using these commands and compare output at https://github.com/ToolboxHub/ToolboxToolbox#installation**
 `tbUse('sample-repo');`
 `which master.txt`
+
 **If you get a connection error with Github, you can install them manually via command line:**
 `cd /work/mindlab/Projects/fitkids2mus/matlabprograms/toolboxes`
 `git clone https://github.com/ToolboxHub/ToolboxRegistry`
 `git clone https://github.com/ToolboxHub/sample-repo`
-**But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!**
+
+**But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!****
 `tbUse('vistasoft');` should give the appropriate output now!
 
-**Check if SPM works via MATLAB. Running `spm` should install everything needed.******
+**Check if SPM works via MATLAB. Running `spm` should install everything needed.********
 `addpath /work/mindlab/Projects/fitkids2mus/matlabprograms/spm12`
 `spm`
 
-*** I also made a startup.m file adapted from the Vistasoft startup.m provided to take me directly to where my MATLAB programs are installed when I open MATLAB. It also adds SPM, AFQ, and Vistasoft to my path automatically.
+**I also made a startup.m file adapted from the Vistasoft startup.m provided to take me directly to where my MATLAB programs are installed when I open MATLAB. It also adds SPM, AFQ, and Vistasoft to my path automatically.**
 
 # Step 2: convert FSL preprocessed files and generate a DT6.mat file for each subject
 [makedt6.mat](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/makedt6.m) is how I did this. Start in the folder containing all your subject folders (/work/mindlab/Projects/fitkids2mus/matlabprograms/original_data in my case) and you can run the code through the MATLAB GUI.
