@@ -29,8 +29,8 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `cd /work/mindlab/Projects/fitkids2mus/matlabprograms/toolboxes`
 `git clone https://github.com/ToolboxHub/ToolboxRegistry`
 `git clone https://github.com/ToolboxHub/sample-repo`
-# But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!
-`tbUse('vistasoft');`
+### But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!
+`tbUse('vistasoft');` should give the appropriate output now!
 
 ### You can also check if SPM works via command line
 `matlab -nodisplay`
