@@ -40,6 +40,13 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 
 **I also made a startup.m file adapted from the Vistasoft startup.m provided to take me directly to where my MATLAB programs are installed when I open MATLAB. It also adds SPM, AFQ, and Vistasoft to my path automatically.**
 
-# Step 2: convert FSL preprocessed files and generate a DT6.mat file for each subject
+# Step 2: convert FSL preprocessed files and generate a dt6.mat file for each subject
 [makedt6.mat](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/makedt6.m) is how I did this. Start in the folder containing all your subject folders (/work/mindlab/Projects/fitkids2mus/matlabprograms/original_data in my case) and you can run the code through the MATLAB GUI.
 
+# Step 3: rename if not named dt6.mat
+My dt6.mat files were names sub???_1_dfit_dt6.mat, but this won't be recognized if you try to run AFQ functions. If you have the same issue, run [rename_dt6.sh](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/rename_dt6.sh) to rename the files.
+
+# Step 4:  run AFQ_run
+Run AFQ_run(sub_dirs, sub_groups) after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
+`addpath(fullfile(spm('dir'),'toolbox','OldNorm'))`
+`addpath(fullfile(spm('dir'),'toolbox','OldSeg'))`
