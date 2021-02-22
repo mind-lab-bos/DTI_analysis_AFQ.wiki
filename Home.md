@@ -58,6 +58,6 @@ Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, s
 
 `afq=AFQ_Create('sub_dir', sub_dirs, 'sub_group', sub_group, 'outdir', outdir)`
 
-Run `AFQ_run(sub_dirs, sub_groups, afq)` after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
+Run `[afq, patient_data, control_data, norms, abn, abnTracts] = AFQ_run(sub_dirs, sub_group, afq)` after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
 `addpath(fullfile(spm('dir'),'toolbox','OldNorm'))`
 `addpath(fullfile(spm('dir'),'toolbox','OldSeg'))`
