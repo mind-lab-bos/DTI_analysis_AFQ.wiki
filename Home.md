@@ -46,7 +46,17 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 # Step 3: rename if not named dt6.mat
 My dt6.mat files were names sub???_1_dfit_dt6.mat, but this won't be recognized if you try to run AFQ functions. If you have the same issue, run [rename_dt6.sh](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/rename_dt6.sh) to rename the files.
 
-# Step 4:  run AFQ_run
-Run AFQ_run(sub_dirs, sub_groups) after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
+# Step 4:  create afq structure and run AFQ_run
+Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, sub_group, and outdir using `sub_dirs = fileread('sub_dirs.txt');
+sub_dirs = regexp(sub_dirs, '\r\n|\r|\n', 'split');
+
+sub_group = fileread('sub_group.txt');
+sub_group = regexp(sub_group, '\r\n|\r|\n', 'split');
+
+outdir='/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output'
+
+afq=AFQ_Create('sub_dir', sub_dirs, 'sub_group', sub_group, 'outdir', outdir)`
+
+Run `AFQ_run(sub_dirs, sub_groups, afq)` after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
 `addpath(fullfile(spm('dir'),'toolbox','OldNorm'))`
 `addpath(fullfile(spm('dir'),'toolbox','OldSeg'))`
