@@ -51,8 +51,7 @@ Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, s
 `sub_dirs = fileread('sub_dirs.txt');`
 `sub_dirs = regexp(sub_dirs, '\r\n|\r|\n', 'split');`
 
-`sub_group = fileread('sub_group.txt');`
-`sub_group = regexp(sub_group, '\r\n|\r|\n', 'split');`
+`sub_group=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];`
 
 `outdir='/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output'`
 
