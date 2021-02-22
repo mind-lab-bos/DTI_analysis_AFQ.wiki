@@ -22,8 +22,7 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `userpath(newpath)`
 `startup`
 
-**Test toolboxes installed using these commands and compare output at https://github.com/ToolboxHub/ToolboxToolbox#installation**
-`tbUse('sample-repo');`
+Test toolboxes installed using these commands and compare output at https://github.com/ToolboxHub/ToolboxToolbox#installation
 `which master.txt`
 
 **If you get a connection error with Github, you can install them manually via command line:**
@@ -34,11 +33,11 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 **But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!**
 `tbUse('vistasoft');` should give the appropriate output now!
 
-**Check if SPM works via MATLAB. Running `spm` should install everything needed.**
+Check if SPM works via MATLAB. Running `spm` should install everything needed.
 `addpath /work/mindlab/Projects/fitkids2mus/matlabprograms/spm12`
 `spm`
 
-**I also made a startup.m file adapted from the Vistasoft startup.m provided to take me directly to where my MATLAB programs are installed when I open MATLAB. It also adds SPM, AFQ, and Vistasoft to my path automatically.**
+I also made a startup.m file adapted from the Vistasoft startup.m provided to take me directly to where my MATLAB programs are installed when I open MATLAB. It also adds SPM, AFQ, and Vistasoft to my path automatically.
 
 # Step 2: convert FSL preprocessed files and generate a dt6.mat file for each subject
 [makedt6.mat](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/makedt6.m) is how I did this. Start in the folder containing all your subject folders (/work/mindlab/Projects/fitkids2mus/matlabprograms/original_data in my case) and you can run the code through the MATLAB GUI.
