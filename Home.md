@@ -34,7 +34,7 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 **But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!****
 `tbUse('vistasoft');` should give the appropriate output now!
 
-**Check if SPM works via MATLAB. Running `spm` should install everything needed.********
+**Check if SPM works via MATLAB. Running `spm` should install everything needed.**
 `addpath /work/mindlab/Projects/fitkids2mus/matlabprograms/spm12`
 `spm`
 
