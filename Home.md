@@ -47,7 +47,9 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 My dt6.mat files were names sub???_1_dfit_dt6.mat, but this won't be recognized if you try to run AFQ functions. If you have the same issue, run [rename_dt6.sh](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/rename_dt6.sh) to rename the files.
 
 # Step 4:  create afq structure and run AFQ_run
-Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, sub_group, and outdir using `sub_dirs = fileread('sub_dirs.txt');
+Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, sub_group, and outdir using the following commands in the MATLAB command window:
+
+`sub_dirs = fileread('sub_dirs.txt');
 sub_dirs = regexp(sub_dirs, '\r\n|\r|\n', 'split');
 
 sub_group = fileread('sub_group.txt');
