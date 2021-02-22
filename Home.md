@@ -17,7 +17,7 @@ See here for more: https://en.wikibooks.org/wiki/SPM/Installation_on_64bit_Linux
 Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `cp -p (where-you-cloned-it)/ToolboxToolbox/sampleStartup.m (your-userpath)/startup.m`
 
-**In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 10 GB): **
+**In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 10 GB):**
 `newpath = '/work/mindlab/Projects/fitkids2mus/matlabprograms`
 `userpath(newpath)`
 `startup`
@@ -31,7 +31,7 @@ Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `git clone https://github.com/ToolboxHub/ToolboxRegistry`
 `git clone https://github.com/ToolboxHub/sample-repo`
 
-**But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!****
+**But this is not feasible! File a ticket with RC and they will fix the connection error (detail the error, they will fix something on their end). Now back to MATLAB to test, the test commands work after filing a ticket with RC!!**
 `tbUse('vistasoft');` should give the appropriate output now!
 
 **Check if SPM works via MATLAB. Running `spm` should install everything needed.**
