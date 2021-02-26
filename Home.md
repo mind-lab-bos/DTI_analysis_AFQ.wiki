@@ -60,3 +60,10 @@ Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, s
 Run `[afq, patient_data, control_data, norms, abn, abnTracts] = AFQ_run(sub_dirs, sub_group, afq)` after initializing sub_dirs as subject directory names and sub_groups as a vector of 0's and 1's depending on the group (in my case 0 was nonmusicians and 1 was musicians). If you get spm_normalise or spm_invDef errors, type these into the MATLAB command line or add it to your startup.m
 `addpath(fullfile(spm('dir'),'toolbox','OldNorm'))`
 `addpath(fullfile(spm('dir'),'toolbox','OldSeg'))`
+
+# Step 4:  Plot results
+
+After running `AFQ_run`, you will have plots for each of the 20 tracts with the group mean +/- 1 standard error of the mean. Each group is on the same plot in a different color. I saved these plots in `/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output/figures`
+
+Tract diffusion profiles will also be plotted for each patient with respect to the control group norms as well. with afq.params.cutoff (10, 90 in my case) as the width of the outer confidence interval in percentiles to plot for the norms. I saved these plots to `/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output/figures/abnormal_vs_control`
+
