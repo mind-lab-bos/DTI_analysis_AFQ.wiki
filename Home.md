@@ -67,3 +67,6 @@ After running `AFQ_run`, you will have plots for each of the 20 tracts with the 
 
 Tract diffusion profiles will also be plotted for each patient with respect to the control group norms as well. with afq.params.cutoff (10, 90 in my case) as the width of the outer confidence interval in percentiles to plot for the norms. I saved these plots to `/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output/figures/abnormal_vs_control`
 
+# Step 5: Render tracts
+
+See [the AFQ_RenderFibers.m code](https://github.com/yeatmanlab/AFQ/blob/master/3Dmesh/AFQ_RenderFibers.m) for all the different options
