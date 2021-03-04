@@ -42,6 +42,8 @@ I also made a startup.m file adapted from the Vistasoft startup.m provided to ta
 # Step 2: convert FSL preprocessed files and generate a dt6.mat file for each subject
 [makedt6.mat](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/makedt6.m) is how I did this. Start in the folder containing all your subject folders (/work/mindlab/Projects/fitkids2mus/matlabprograms/original_data in my case) and you can run the code through the MATLAB GUI.
 
+You will need to AC-PC (anterior commissure and posterior commissure) align the FA image to generate a T1 image. Use `mrAnatAverageAcpcNifti` for this (you will need to manually select the AC, PC, and midsaggital points). Use the output file, 'average.nii.gz' as the T1 aligned image in `dtiMakeDt6FromFsl`
+
 Check your dt6.mat files using `dtiFiberUI` and loading in one of the dt6 files. Put an ROI in the splenium of the corpus callosum which should be red (ROIS > new) and tract from it (Fibers > Track from current ROI). Tractography should follow the shape of the corpus callosum!
 
 # Step 3: rename if not named dt6.mat
