@@ -42,6 +42,8 @@ I also made a startup.m file adapted from the Vistasoft startup.m provided to ta
 # Step 2: convert FSL preprocessed files and generate a dt6.mat file for each subject
 [makedt6.mat](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/makedt6.m) is how I did this. Start in the folder containing all your subject folders (/work/mindlab/Projects/fitkids2mus/matlabprograms/original_data in my case) and you can run the code through the MATLAB GUI.
 
+Check your dt6.mat files using `dtiFiberUI` and loading in one of the dt6 files. Put an ROI in the splenium of the corpus callosum which should be red (ROIS > new) and tract from it (Fibers > Track from current ROI). Tractography should follow the shape of the corpus callosum!
+
 # Step 3: rename if not named dt6.mat
 My dt6.mat files were names sub???_1_dfit_dt6.mat, but this won't be recognized if you try to run AFQ functions. If you have the same issue, run [rename_dt6.sh](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/rename_dt6.sh) to rename the files.
 
