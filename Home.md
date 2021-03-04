@@ -72,3 +72,6 @@ Tract diffusion profiles will also be plotted for each patient with respect to t
 # Step 5: Render tracts
 
 See [the AFQ_RenderFibers.m code](https://github.com/yeatmanlab/AFQ/blob/master/3Dmesh/AFQ_RenderFibers.m) for all the different options
+
+# Helpful sites:
+[Example of the pipeline for one subject with expected output](http://yeatmanlab.github.io/AFQ/tutorials/AFQ_example)
