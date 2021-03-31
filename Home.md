@@ -17,7 +17,7 @@ See here for more: https://en.wikibooks.org/wiki/SPM/Installation_on_64bit_Linux
 Follow Instructions: https://github.com/ToolboxHub/ToolboxToolbox#installation
 `cp -p (where-you-cloned-it)/ToolboxToolbox/sampleStartup.m (your-userpath)/startup.m`
 
-**In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 10 GB):**
+**In Matlab (I did this via DiscoveryOnDemand with a MATLAB interactive session, 32 GB RAM, GPU checked):**
 `newpath = '/work/mindlab/Projects/fitkids2mus/matlabprograms`
 `userpath(newpath)`
 `startup`
