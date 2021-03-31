@@ -65,6 +65,8 @@ Run `[afq, patient_data, control_data, norms, abn, abnTracts] = AFQ_run(sub_dirs
 `addpath(fullfile(spm('dir'),'toolbox','OldNorm'))`
 `addpath(fullfile(spm('dir'),'toolbox','OldSeg'))`
 
+I saved all the output variables to AFQ_run_ouput for easy future access (needed for step 6)
+
 # Step 4:  Plot results
 
 After running `AFQ_run`, you will have plots for each of the 20 tracts with the group mean +/- 1 standard error of the mean. Each group is on the same plot in a different color. I saved these plots in `/work/mindlab/Projects/fitkids2mus/AFQ_analysis/AFQ_run_output/figures`
