@@ -5,8 +5,8 @@ You will need to AC-PC (anterior commissure and posterior commissure) align the 
 
 Check your dt6.mat files using `dtiFiberUI` and loading in one of the dt6 files. Put an ROI in the splenium of the corpus callosum which should be red (ROIS > new) and tract from it (Fibers > Track from current ROI). Tractography should follow the shape of the corpus callosum!
 
-# Step 2: Generate dt6.mat files
-My dt6.mat files were names sub???_1_dfit_dt6.mat, but this won't be recognized if you try to run AFQ functions. If you have the same issue, run [rename_dt6.sh](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/rename_dt6.sh) to rename the files.
+# Step 2: Preprocess with dtilnit (generates dt6.mat files)
+I used [makedt6.m](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/mci/makedt6.m) to generate dt6.mat files and preprocess the data with dtilnit. Make sure to choose the raw nifti file that was copied and the ACPC aligned T1w file in the popup!
 
 # Step 3:  create afq structure and run AFQ_run
 Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, sub_group, and outdir using the following commands in the MATLAB command window:
