@@ -36,7 +36,7 @@ Tract diffusion profiles will also be plotted for each patient with respect to t
 
 See [the AFQ_RenderFibers.m code](https://github.com/yeatmanlab/AFQ/blob/master/3Dmesh/AFQ_RenderFibers.m) for all the different options.
 
-I adapted the AFQ_RenferFibers.m code to write[export_individual_tracts.m](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/export_individual_tracts.m) because I was interested in comparing individual images for each tract (especially the SLF and arcuates) to the mrDiffusion tracking.
+I adapted the AFQ_RenferFibers.m code to write [export_individual_tracts.m](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/export_individual_tracts.m) because I was interested in comparing individual images for each tract (especially the SLF and arcuates) to the mrDiffusion tracking.
 
 # Step 6: Export Results
 
