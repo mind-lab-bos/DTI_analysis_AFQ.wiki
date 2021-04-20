@@ -8,6 +8,8 @@ Check your dt6.mat files using `dtiFiberUI` and loading in one of the dt6 files.
 # Step 2: Preprocess with dtilnit (generates dt6.mat files)
 I used [makedt6.m](https://github.com/mind-lab-bos/DTI_analysis_AFQ/blob/main/preprocessing/mci/makedt6.m) to generate dt6.mat files and preprocess the data with dtilnit. Make sure to choose the raw nifti file that was copied and the ACPC aligned T1w file in the popup! This step takes around 20-30 minutes per subject.
 
+I ended up writing scripts to run them for multiple participants at once via Discovery. The files are located [here](https://github.com/mind-lab-bos/DTI_analysis_AFQ/tree/main/preprocessing/mci/dtiInit) and can be run using `./dtiInit.sh` via command line.
+ 
 # Step 3:  Run AFQ_run
 Use AFQ_Create to change any parameters you want to alter. I changed sub_dirs, sub_group, and outdir using the following commands in the MATLAB command window:
 
