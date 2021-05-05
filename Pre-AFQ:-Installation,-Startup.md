@@ -3,6 +3,8 @@ Welcome to the DTI_analysis_AFQ wiki!
 When running jobs via Discovery, use `srun --partition=short --nodes=1 --ntasks=1 --pty --export=All --mem=16GB --time=08:00:00 /bin/bash` to prevent taking resources from other users at the login node
 
 # Step 1: Install programs (Vistasoft, AFQ, SPM, SPM updates)
+
+**In terminal:**
 `wget https://www.fil.ion.ucl.ac.uk/spm/download/restricted/eldorado/spm12.zip`
 
 `wget http://www.fil.ion.ucl.ac.uk/spm/download/spm12_updates/spm12_updates_r7771.zip`
